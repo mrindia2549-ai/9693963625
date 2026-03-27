@@ -1,0 +1,9 @@
+{
+  "name": "Remix: GuardianLink",
+  "description": "A comprehensive parental control suite with real-time GPS tracking, remote camera/audio monitoring, battery checks, and emergency signals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
